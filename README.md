@@ -1,5 +1,5 @@
-## Hi there 👋
-Hi, I'm Sanya Chauhan
+## Hello there 👋
+I'm Sanya Chauhan
 
 BTech CSE (Data Science) Student | Aspiring Developer
 
